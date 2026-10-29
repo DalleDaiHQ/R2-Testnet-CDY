@@ -38,7 +38,7 @@ Follow the step-by-step guide below to set up and run the bot:
 Use Git to download the source code:
 
 ```bash
-git clone https://github.com/cryptodai3/R2-Testnet-CDY
+git clone https://github.com/DalleDai/R2-Testnet-CDY
 ````
 ```bash
 cd R2-Testnet-CDY
@@ -141,7 +141,7 @@ R2-Testnet-CDY/
 
 ### 💬 Need Help?
 
-* 🐛 **Bug Reports**: [Open a GitHub Issue](https://github.com/cryptodai3/R2-Testnet-CDY/issues)
+* 🐛 **Bug Reports**: [Open a GitHub Issue](https://github.com/DalleDai/R2-Testnet-CDY/issues)
 * 💡 **Channel**: Join [@cryptodai3](https://t.me/cryptodai3)
 * 🌐 **Community**: Join [YetiDAO Telegram](https://t.me/YetiDAO)
 
