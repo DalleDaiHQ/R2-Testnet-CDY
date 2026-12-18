@@ -38,11 +38,11 @@ Follow the step-by-step guide below to set up and run the bot:
 Use Git to download the source code:
 
 ```bash
-git clone https://github.com/DalleDai/R2-Testnet-CDY
-````
+git clone https://github.com/DalleDaiHQ/R2-Testnet-CDY
+```
 ```bash
 cd R2-Testnet-CDY
-````
+```
 
 ---
 
@@ -118,7 +118,7 @@ R2-Testnet-CDY/
 
 **Happy Farming!** 🚀🌾
 
-*Brought to you by [CryptoDai3](https://t.me/cryptodai3) X [YetiDAO](https://t.me/YetiDAO)*
+*Brought to you by [DalleDai](https://t.me/dalle_dai) X [YetiDAO](https://t.me/YetiDAO)*
 
 ---
 
@@ -141,8 +141,8 @@ R2-Testnet-CDY/
 
 ### 💬 Need Help?
 
-* 🐛 **Bug Reports**: [Open a GitHub Issue](https://github.com/DalleDai/R2-Testnet-CDY/issues)
-* 💡 **Channel**: Join [@cryptodai3](https://t.me/cryptodai3)
+* 🐛 **Bug Reports**: [Open a GitHub Issue](https://github.com/DalleDaiHQ/R2-Testnet-CDY/issues)
+* 💡 **Channel**: Join [@dalle_dai](https://t.me/dalle_dai)
 * 🌐 **Community**: Join [YetiDAO Telegram](https://t.me/YetiDAO)
 
 ---
